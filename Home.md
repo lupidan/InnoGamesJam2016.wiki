@@ -23,6 +23,9 @@ This is a game in which it is important to know the movements of your opponent.
  5. Finish a turn
  6. The units will show the result at the same time to both players and resolve the attacks
 
+# Controllers
+ - Mouse or finger
+
 # Contributors
  - Daniel Lupiañez
  - Dennis Bliefernicht
